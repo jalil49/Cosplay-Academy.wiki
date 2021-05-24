@@ -33,5 +33,6 @@ _umm... any way to do this automatically?_
 
 * Not unless people include [Additional Card Info](https://github.com/jalil49/Maker_Tools/tree/main/Additional%20Card%20Info) on the card (This mod is only about a week old as of today May 24, 2021 and No known cards in circulation that I know of, really need a bulk writing tool), writing this I decided to make a new feature to Organize this. Just an "Unorganized" folder that will attempt to organize the cards according the the creators thoughts at start up.
 
-
+_Can I just put folders in the Hstate folder?_
+* Yes, They won't be treated differently as those contained directly in those folders.
 
