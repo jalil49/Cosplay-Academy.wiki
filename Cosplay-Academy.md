@@ -1,5 +1,4 @@
-# Cosplay Academy
- _What is Cosplay Academy?_
+_What is Cosplay Academy?_
 
   * Cosplay Academy is a MOD for KK and KKP. This mod adds functionality to randomize outfits using player created coordinates and applying them to characters.
 
