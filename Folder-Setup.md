@@ -1,6 +1,6 @@
 With update 8.0.0 the required folders are now created at start up. Prior to this version the folders would only generate once the game tries to use my plugin.
 
-The plugin will create the folders (+1 different one) in your Coordinate folder which is located at (Install directory)\UserData\coordinate. 
+The plugin will create the folders (+1 different one) in your Coordinate folder which is located at (Install-directory)\UserData\coordinate. 
 
 * Afterschool
 * Casual
